@@ -1,0 +1,17 @@
+# My Plan
+docs/planning
+
+# Build
+build/
+*.o
+*.a
+*.so
+
+# BPF generated
+apps/agent/skel/*.skel.h
+apps/agent/bpf/headers/vmlinux.h
+
+# IDE
+.vscode/
+.cache/
+compile_commands.json
